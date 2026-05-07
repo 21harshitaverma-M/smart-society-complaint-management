@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Resident Dashboard</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</head>
+<body class="bg-light">
+    <nav class="navbar navbar-expand-lg navbar-dark bg-primary">
+        <div class="container-fluid">
+            <span class="navbar-brand">🏘️ Society Complaint System</span>
+            <div class="d-flex">
+                <span class="navbar-text me-3">Welcome, {{ name }}</span>
+                <a href="/logout" class="btn btn-light btn-sm">Logout</a>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container mt-5">
+        <h3 class="text-center mb-4">Resident Dashboard</h3>
+
+        <div class="d-grid gap-3 col-6 mx-auto">
+            <a href="/file-complaint" class="btn btn-outline-success btn-lg">📩 File New Complaint</a>
+            <a href="/my-complaints" class="btn btn-outline-info btn-lg">📄 View My Complaints</a>
+        </div>
+    </div>
+</body>
+</html>
